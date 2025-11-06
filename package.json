@@ -6,7 +6,9 @@
     "dev": "turbo run dev",
     "lint": "turbo run lint",
     "check-types": "turbo run check-types",
-    "format": "prettier --write \"**/*.{ts,tsx,md}\""
+    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
+    "db:generate": "drizzle-kit generate --config packages/db-package/src/drizzle.config.ts",
+    "db:migrate": "drizzle-kit push --config packages/db-package/src/drizzle.config.ts"
   },
   "devDependencies": {
     "prettier": "^3.6.0",
